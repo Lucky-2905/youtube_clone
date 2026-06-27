@@ -1,0 +1,42 @@
+.right_portion{
+    width: 400px;
+    display: flex;
+    align-items: center;
+}
+.create{
+    height: 24px;
+    width: 24px;
+    padding-left: 230px;
+    margin-right: 30px;
+}
+.notification{
+    height: 26px;
+    width: 26px;
+    padding: 10px 10px 10px 10px;
+}
+.current_profile{
+    height: 40px;
+    border-radius: 20px;
+    margin-left: 30px;
+}
+.notification-icon{
+    position: relative;
+    border: none;
+    border-radius:25px 25px 25px 25px;
+}
+
+.notification-count{
+    position: absolute;
+    background-color: rgb(207, 17, 17);
+    top: 5px;
+    right: 7px;
+    width: 12px;
+    border-radius: 9px 9px 9px 9px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    padding-left: 4px;
+}
+.notification-icon:hover{
+    background-color:rgb(226, 214, 214);;
+    
+}

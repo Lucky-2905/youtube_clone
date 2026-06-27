@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>youtube_clone</title>
+    <style>
+            .search{
+                border-radius: 20px;
+                border: 1px solid rgb(188, 215, 215);
+                background-color: rgb(243, 233, 233);
+                margin-left: 600px;
+                padding: 5px 0px 5px 10px;
+                display: block;
+            }
+
+            .video-grid{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                column-gap: 15px;
+                row-gap: 30px;
+            }
+
+            .video-preview{
+                width: 100%;
+            }
+            .video-preview:hover{
+                box-shadow: 2px 2px 5px black;
+                transition: box-shadow 1s;
+            }
+
+            .thumbnail{
+                width: 100%;
+            }
+            .thumbnail:hover{
+                color: pink;
+                opacity: 0.7;
+                transition: opacity 1s;
+            }
+
+            .video-info-grid{
+                display: grid;
+                grid-template-columns: 50px 1fr;
+            }
+
+            .profile{
+                width: 40px;
+                border-radius: 20px;
+                margin-top: 10px;
+            }
+
+            .bio{
+                font-weight: 600;
+                font-family: Arial, Helvetica, sans-serif;
+                margin-top: 8px;
+                margin-bottom: 10px;
+            }
+
+            h5{
+                color: rgb(96, 96, 96);
+                font-size: 14px;
+                margin-top: 0;
+                margin-bottom: 8px;
+                font-weight: 400;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+    </style>
+</head>
+<body>
+    <input class="search" type="text" placeholder="Search">
+    <div class="video-grid">
+
+    <div class="video-preview">
+        <img class="thumbnail"
+        src="https://i.ytimg.com/vi/JeKkzmko-Vk/hq720.jpg">
+
+        <div class="video-info-grid">
+            <img class="profile"
+            src="https://yt3.ggpht.com/vHwkfKXT76Yp_aqJ21wBMqX2094mWUbXgUK48vT4qvKkxnEy_OWkYuROwrBqKBmEd8RN2GkK=s68-c-k-c0x00ffffff-no-rj">
+
+            <div>
+                <p class="bio">
+                    Earn ₹25000/Month Building AI Websites for Local Business
+                </p>
+
+                <h5>Swaroop Talks ✅</h5>
+                <h5>2.2k views · 3 hours ago</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="video-preview">
+        <img class="thumbnail"
+        src="https://i.ytimg.com/vi/jaKvU3A28vY/hq720.jpg">
+
+        <div class="video-info-grid">
+            <img class="profile"
+            src="https://yt3.ggpht.com/PTrTKrafboo3AmRGbv6QhMdObG_W62DA99DpDLvH8-xVWl88mQ1MB186kyuKd8Nsv0MGnM3y=s88-c-k-c0x00ffffff-no-rj">
+
+            <div>
+                <p class="bio">
+                    English Vinglish | Superhit Full Hindi Movie | Sridevi, Adil
+                </p>
+
+                <h5>Eros Universe Big Picture</h5>
+                <h5>1.6M subscribers · 6 months ago</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="video-preview">
+        <img class="thumbnail"
+        src="https://i.ytimg.com/vi/JeKkzmko-Vk/hq720.jpg">
+
+        <div class="video-info-grid">
+            <img class="profile"
+            src="https://yt3.ggpht.com/vHwkfKXT76Yp_aqJ21wBMqX2094mWUbXgUK48vT4qvKkxnEy_OWkYuROwrBqKBmEd8RN2GkK=s68-c-k-c0x00ffffff-no-rj">
+
+            <div>
+                <p class="bio">
+                    Earn ₹25000/Month Building AI Websites for Local Business
+                </p>
+
+                <h5>Swaroop Talks ✅</h5>
+                <h5>2.2k views · 3 hours ago</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="video-preview">
+        <img class="thumbnail"
+        src="https://i.ytimg.com/vi/jaKvU3A28vY/hq720.jpg">
+
+        <div class="video-info-grid">
+            <img class="profile"
+            src="https://yt3.ggpht.com/PTrTKrafboo3AmRGbv6QhMdObG_W62DA99DpDLvH8-xVWl88mQ1MB186kyuKd8Nsv0MGnM3y=s88-c-k-c0x00ffffff-no-rj">
+
+            <div>
+                <p class="bio">
+                    English Vinglish | Superhit Full Hindi Movie | Sridevi, Adil
+                </p>
+
+                <h5>Eros Universe Big Picture</h5>
+                <h5>1.6M subscribers · 6 months ago</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="video-preview">
+        <img class="thumbnail"
+        src="https://i.ytimg.com/vi/JeKkzmko-Vk/hq720.jpg">
+
+        <div class="video-info-grid">
+            <img class="profile"
+            src="https://yt3.ggpht.com/vHwkfKXT76Yp_aqJ21wBMqX2094mWUbXgUK48vT4qvKkxnEy_OWkYuROwrBqKBmEd8RN2GkK=s68-c-k-c0x00ffffff-no-rj">
+
+            <div>
+                <p class="bio">
+                    Earn ₹25000/Month Building AI Websites for Local Business
+                </p>
+
+                <h5>Swaroop Talks ✅</h5>
+                <h5>2.2k views · 3 hours ago</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="video-preview">
+        <img class="thumbnail"
+        src="https://i.ytimg.com/vi/jaKvU3A28vY/hq720.jpg">
+
+        <div class="video-info-grid">
+            <img class="profile"
+            src="https://yt3.ggpht.com/PTrTKrafboo3AmRGbv6QhMdObG_W62DA99DpDLvH8-xVWl88mQ1MB186kyuKd8Nsv0MGnM3y=s88-c-k-c0x00ffffff-no-rj">
+
+            <div>
+                <p class="bio">
+                    English Vinglish | Superhit Full Hindi Movie | Sridevi, Adil
+                </p>
+
+                <h5>Eros Universe Big Picture</h5>
+                <h5>1.6M subscribers · 6 months ago</h5>
+            </div>
+        </div>
+    </div>
+
+</div>
+    
+</body>
+</html>

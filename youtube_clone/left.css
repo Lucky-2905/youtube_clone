@@ -1,0 +1,15 @@
+.hamberger{
+    width:24px;
+    height: 24px;
+    margin-left: 24px;
+    margin-right: 24px;
+} 
+.youtube_icon{
+    width: 90px;
+    height: 20px;
+    margin-right:254px;
+}
+.left{
+    display: flex;
+    align-items: center;
+}
